@@ -23,7 +23,3 @@ static frontend website
 #🛠️ Technologies Used
 
 HTML5,CSS3,Bootstrap,Media Query
-
-CSS3
-
-JavaScript
